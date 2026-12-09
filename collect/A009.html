@@ -1,0 +1,372 @@
+<!DOCTYPE HTML>
+<html lang="zh" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>通往奴役之路 - 个人收藏</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="收藏看到的好文章">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="favicon-8114d1fc.png">
+        <link rel="stylesheet" href="css/variables-8adf115d.css">
+        <link rel="stylesheet" href="css/general-e96d0476.css">
+        <link rel="stylesheet" href="css/chrome-d279d366.css">
+        <link rel="stylesheet" href="css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="toc-cc7a2c99.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                    </div>
+
+                    <h1 class="menu-title">个人收藏</h1>
+
+                    <div class="right-buttons">
+                        <a href="print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/taanng/blog_code_private" title="Git repository" aria-label="Git repository">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="通往奴役之路"><a class="header" href="#通往奴役之路">通往奴役之路</a></h1>
+<p>1944年3月10日，英国经济学家哈耶克出版了一本书，叫做《通往奴役之路》，作为自由主义的旗手，哈耶克旗帜鲜明的提出对经济控制的批判，以及对社会主义的否定，包括当时在欧洲大行其道的社会民主主义。同样的，他对行业监管、社会保障及福利也提出了强烈的反对意见。</p>
+<p>这本书有两位亮瞎眼的粉丝，男的叫罗纳德.里根，女的叫玛格丽特.撒切尔，在这两位超级粉丝的推动下，哈耶克描绘的光辉道路正式开启了，<strong>也就是从他们起，开创了奴役中产的新时代。</strong></p>
+<p>一、</p>
+<p>二战以后，因为美苏争霸导致的制度竞争，主要西方国家为讨好民众，都相继进入了福利社会。</p>
+<p><strong>这是欧美中产阶级最幸福的时代，美国梦的光环也在那个年代造就。</strong></p>
+<p>1973年10月第四次中东战争开启，为打击以色列，石油输出组织宣布收回石油标价权，并将原油价格从每桶3.011美元提高到10.651美元，油价一夜间涨了三倍多，后来又上跳到80多美元，从而触发了二战之后最严重的经济危机。</p>
+<p>福利社会需要大量的资金支持，持续三年的石油危机对主要发达国家经济造成了严重冲击，美国工业生产总值下降了14%，日本下降了20%，所有的工业国经济增速都在急剧放缓，高达两位数的通胀也伴随而来。</p>
+<p>为了应对史无前例的滞涨，撒切尔-里根时代正式拉开序幕，1979年，撒切尔当选为英国首相，在特蕾莎梅之前，这是英国历史上唯一一个女首相，在她当选之前，英国通胀率曾经一度高达26%。</p>
+<p>上任以后的撒切尔把降低通胀作为了第一战，她逐年降低了货币发行量，缩紧公共开支，提高银行利率，一系列金融政策终于开始生效，1980年通胀率是21%，1981年降至7%，到了1987年，只有3%，一切都看起来很好。</p>
+<p>因为抑制通胀卓有成效，女首相紧接着就发起了一场“撒切尔革命”，同时在财政、税收、福利、工会等方向发起攻击，<strong>试图一举摧毁二战后英国工党建立的福利社会</strong>。包括私有化、去监管化、减税、取消汇率管制、打击工会力量以及颂扬财富创造等都成了当时的社会主流意志。</p>
+<p>撒切尔曾直言不讳地说：“当履行政治与经济责任发生矛盾时，经济的需要应该占第一位。”</p>
+<p>尽管全国失业率节节攀升，她不为所动，宣称，<strong>高福利政策必须改变，政府对经济的干预必须弱化，发挥市场的作用</strong>。</p>
+<p>撒切尔有句名言，“经济学是一种方法，其目的是改变灵魂。”言下之意，英国人必须重新发掘诸如努力工作、勤俭节约等传统美德。“不劳而获”的福利社会已经结束。</p>
+<p>作为哈耶克的铁粉，撒切尔全力实践新自由主义：大力削减政府的福利开支；1983年开始大规模推行国企私有化政策。</p>
+<p>从私有化和去福利化开始，英国低收入的平民必须交纳个人所得税，贫富差距越发的大，不光中产，底层对撒切尔也越发不满。</p>
+<p>当然了，改革就会触动利益，无非是触动谁的利益，是少数资本家，还是普通民众。</p>
+<p>每一次改革都有牺牲品，只不过这一次的牺牲品是英国的广大中产群众。</p>
+<blockquote>
+<p>1984年6月19日，在英国北部南约克郡的奥格里夫炼焦厂门前，一场世纪大战爆发。沉寂了近1个世纪的骑兵再度焕发青春！</p>
+<p>英国政府利用骑兵的冲击力摧垮了由6000人组成的防线。随后数千名勇士手持盾牌大棒就势掩杀。用3000人彻底击败6000人，创造了20世纪末的一次以少胜多的经典战役，史称“奥格里夫大捷”。</p>
+</blockquote>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43icAbvNlnkDQCsrcV4c7tviaIlTS20DwCQn9tcqicU2MALyXnHicnoQyEAJpG0zstQ1RqmSFm9IAnU8Q/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43icAbvNlnkDQCsrcV4c7tviaIlTS20DwCQn9tcqicU2MALyXnHicnoQyEAJpG0zstQ1RqmSFm9IAnU8Q/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p>骑兵总指挥是当时的首相撒切尔夫人。而她击败的对手是因为“国企私有化”和“削减福利”断了生计来讨说法的6000个下岗职工。</p>
+<p><strong>一个群体在改革中牺牲以后，整个机体会用新陈代谢的方式换来新生。</strong></p>
+<p>这一幕其实是似曾相识的场景，我们也有过类似的经历。90年代作为改革先锋，同样的大下岗也在东三省出现了，因为下岗，堵路问题屡见不鲜，马路动不动就被一群人占领，交通停滞，水泄不通。</p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43icAbvNlnkDQCsrcV4c7tviar1gBa4Zf6sJBAnYpUfhYe2EzibrBD5JJVp2MtwJ8JxGNZVRlWLTrkhA/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43icAbvNlnkDQCsrcV4c7tviar1gBa4Zf6sJBAnYpUfhYe2EzibrBD5JJVp2MtwJ8JxGNZVRlWLTrkhA/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p>有一部纪录片叫《铁西区》，拍的是当时的下岗工人，这些人没下岗前是妥妥的中产阶层，九十年代，月薪120块，人人都骑自行车，那地方放到全国都是工业重镇。</p>
+<p>当时东北工人的地位绝不是现在人们嘴里的loser，大概和现在公务员差不多，当地小伙子只要是能进工厂干活，小姑娘很多挺着胸往上蹭，进了工厂你就是国家的人了，国家管你吃管你住，管你生老病死，进不了工厂，看都没人看你一眼。</p>
+<p>96年下岗潮大撒把，一家又一家的工厂倒闭，工人不是下岗就是买断。</p>
+<p>下岗以后是真的穷，只能有活就干，男的做苦力，老婆到市场捡烂菜叶子。</p>
+<p>有孩子的更憋屈，为了给孩子缴学费，还要到黑舞厅陪男人跳舞，有客人的话，一晚上挣个十来块。</p>
+<p>最近因为曲婉婷他妈挪用下岗工人补偿款，社交媒体也在讨论这个事儿，亲历过的网友祝佳音是这么描述的：</p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK404SZwMvOBc15vQlFqYS8QCAgnLhV3ibtuOSdib07Ke8uicaN9t35wiaKe5dvAnPicwAmaaUzOxcVkia91g/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK404SZwMvOBc15vQlFqYS8QCAgnLhV3ibtuOSdib07Ke8uicaN9t35wiaKe5dvAnPicwAmaaUzOxcVkia91g/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p>很多人觉得当时工人懒，确实有懒人，但是要搞清楚，那时候不是懒不懒的问题，是根本没有活给你干，满世界都是下岗工人，75万人的小城15万下岗，哪有那么多活儿，仅有的工作机会到了给钱就干的地步。</p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43oUJKfW34fLJ1s99PQkxxfosOBfKgvDjvqFQJOX2NMtz1CPCu0EZZ5Yxa0WpfGzlummhib7jicT11A/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43oUJKfW34fLJ1s99PQkxxfosOBfKgvDjvqFQJOX2NMtz1CPCu0EZZ5Yxa0WpfGzlummhib7jicT11A/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p>原来的厂长在工人下岗以后摇身一变成了私营业主，和80年代的英国一模一样，有不少最后还上了市，成为现在的利税大户。</p>
+<p>在西南的成都人也有着类似的经历：</p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43oUJKfW34fLJ1s99PQkxxfGwNnC0ILkReUrclj0WX30GUOhCxEMp9m39wHlMTmSzkqJJ3wniaazKA/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43oUJKfW34fLJ1s99PQkxxfGwNnC0ILkReUrclj0WX30GUOhCxEMp9m39wHlMTmSzkqJJ3wniaazKA/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p><strong>这些人和英国国企私有化前的下岗职工一样，有房有工作有完善的社会福利，都是妥妥的中产。</strong></p>
+<p>当时下岗面临的处境大概等同于，40年后你六十五岁，社保系统宣布不堪重负，不再运行了，之前你买的社保，按定期利率+本金退给你，所有媒体都在宣传，心若在，梦就在，加上一首“从头再来”的伴奏。</p>
+<p>后面人们都说东北人不求上进追求稳定，都忙着考公务员进事业单位，很大程度上也是这个时代留下伤痛以后的阴影。</p>
+<p>三集的《铁西区》中有一集专门讲艳粉街，艳粉街里住着大量工人家庭，那一集的年轻人几乎都是工人子弟，这是铁西最绝望的地方，住着被抛弃的人群。</p>
+<p>这群人有多穷呢，网友葵美美也讲述了她的亲历。</p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK404SZwMvOBc15vQlFqYS8QCDboxGDMdt3x1LOfJCh5yPhXLPuHWCciabtVIsNfKkW5ufcWxghZNWyw/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK404SZwMvOBc15vQlFqYS8QCDboxGDMdt3x1LOfJCh5yPhXLPuHWCciabtVIsNfKkW5ufcWxghZNWyw/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p>四五十岁的父母下岗，20岁的年轻人没受过多少教育，家里穷的叮当响，每天无所事事，对未来茫然无措。</p>
+<p>2000年之后，很多城市到处都是东北的黑社会、小姐。他们从哪里来？从艳粉街来，从工人区来。</p>
+<p>不过片子最终没有公开上映，而是以另一种方式消失在人海。</p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43icAbvNlnkDQCsrcV4c7tviaBoKEXRsmEXTrOUibDgmdXvaI4WA3BJ38eZtLSCzk7jJMibdJFKqKNazw/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43icAbvNlnkDQCsrcV4c7tviaBoKEXRsmEXTrOUibDgmdXvaI4WA3BJ38eZtLSCzk7jJMibdJFKqKNazw/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p>私有化带来的阵痛都是相同的。</p>
+<blockquote>
+<p>在撒切尔的大力推动下，“英国的社会公平指标倒退了半个世纪，回到1930年的水平。</p>
+<p>贫困和社会排斥再次成为严峻的社会问题，而且在80年代后期，通货膨胀再次出现，政府的紧缩政策导致很多企业破产，七百多万人忍饥挨饿。</p>
+</blockquote>
+<p>滑稽的是，撒切尔上台后大力推行私有化期间，国际石油价格贴掉了四分之三，从中东战争最高时的80多美元降低到了20多美元。</p>
+<p>即使不需要采取任何措施，都不会再有通胀了，有时候不知道是她真的能力强，还是因为运气好。</p>
+<p>不光是民众，学界也对铁娘子很反感。</p>
+<p>1985年，母校牛津大学拒绝给她颁发荣誉学位，在对这一问题进行表决时，738名学者投了反对票。撒切尔成为了第一位被拒绝授予这一荣誉的曾在牛津就读的英国首相。</p>
+<p>甚至撒切尔死后，一些地方的民众自发的组织了庆祝活动，也是挺好笑的事了。</p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43icAbvNlnkDQCsrcV4c7tviamHPsskGFT9iaicPQUibur2RK3TrtFKKJpjra16eHKjRGf40hThmYsUsXg/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43icAbvNlnkDQCsrcV4c7tviamHPsskGFT9iaicPQUibur2RK3TrtFKKJpjra16eHKjRGf40hThmYsUsXg/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p>不过对撒切尔，企业家的评价都还不错，毕竟立场不同，很多人都是私有化的受益者。</p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43oUJKfW34fLJ1s99PQkxxfJ9onzZUQXnnZBOr3jYr7fAG4Raf6DReKcmfvxwX0pS3ltDj1DpYcNQ/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43oUJKfW34fLJ1s99PQkxxfJ9onzZUQXnnZBOr3jYr7fAG4Raf6DReKcmfvxwX0pS3ltDj1DpYcNQ/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p>回看过去，有意思的是，这些年每次经济出现波动，良心经济学家都会在媒体上大声疾呼，就像当初东林党的口头禅，主公，我有一策，可保大明朝不倒。</p>
+<p><strong>他们说来说去三件事，国企私有化，加强市场的作用和减税。</strong></p>
+<p><strong>从发达国家的历史看，国企私有化和加强市场作用这两件事结合起来，威力巨大，英国给我们做了榜样。</strong></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43oUJKfW34fLJ1s99PQkxxf8oGiccN8ulPqpUicFlUnIicQYMe4BIIChQjmaC7hzXkCESGHRCEIBjOKA/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43oUJKfW34fLJ1s99PQkxxf8oGiccN8ulPqpUicFlUnIicQYMe4BIIChQjmaC7hzXkCESGHRCEIBjOKA/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p>看明白了么，铁路年年涨价，维护能省就省，穷逼爱坐不坐，即使这样，铁路业主还天天向英国政府抱怨亏损，要求增加补贴，<strong>解决问题的办法居然是铁路重新收归国有。</strong></p>
+<p>鼓吹铁路私有化的事儿在我国也是年年有天天有，最近有个城镇化研究中心的主任在财新写了篇文章碰瓷高铁，大意就是高铁是个赔本生意，利润率低，按照他的估算，2016年铁总一年的利息是1568亿元，可铁总的财务报表上2016年利息是752亿，2017年760亿，到了2018年1-9月的利息只有492亿了，其实这年开始，京沪高铁早就开始盈利了。</p>
+<p>文章写了乱七八糟一大堆，总体结论是铁路总公司负债太重需要赶紧改革，<strong>开出的药方依然是改革重组，打破国有铁路的垄断体制，发挥市场的作用，熟悉的配方，熟悉的味道。</strong></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43oUJKfW34fLJ1s99PQkxxfgZS4YxtuybMM3aE4Kd8xoBBF3sMXWfxUEkr2Ht5DTboVW8kQzClTibw/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43oUJKfW34fLJ1s99PQkxxfgZS4YxtuybMM3aE4Kd8xoBBF3sMXWfxUEkr2Ht5DTboVW8kQzClTibw/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p>国企私有化这事儿90年代我们已经吃过亏了，总结了教训以后发觉，经济增长当然重要，不过稳定压倒一切，增长跟稳定比起来，狗屁都不算。</p>
+<p><strong>在国内目前经济体量下，大规模的私有化以后再全面市场化，结果和80年代英国是一样的。电力铁路石化电信这种规模庞大的行业会诞生一批超级富豪，刷新福布斯富豪榜，新富豪们又会推动立法，减税退税，减少基础福利和底层的补助。</strong></p>
+<p>社会达尔文主义就是绝对的市场经济产物，你愿意参与么？</p>
+<p>中国有位受人尊敬的经济学家，是全面私有化的有力推动者，老先生创办了天则经济研究所，据说是名门之后，汪精卫的三公子。一开办就得到了美国福特基金会的大力资助。（关于基金会也是个很有趣的话题，未来有机会会说到）。</p>
+<p><strong>研究所的名字来历，没猜错的话应该是那句物竞天择，适者生存。不适应怎么办？不适应你可以去死啊。自然界不就是这样的法则嘛。</strong></p>
+<p>也不知道他是不是真的为了吃瓜群众好。</p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43oUJKfW34fLJ1s99PQkxxf5fDfNibic7Hp8jbmia5gib6uIM1BUjiblCnA5FFL7u2ZIJXgkthyAibbaCVg/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43oUJKfW34fLJ1s99PQkxxf5fDfNibic7Hp8jbmia5gib6uIM1BUjiblCnA5FFL7u2ZIJXgkthyAibbaCVg/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p>梳理历史，有时觉得这些经济学家真是好笑，面子上端的是温文尔雅，为民疾呼，骨子里装的全都是自己的小九九。</p>
+<p>世界银行曾经给中国经济开出几个药方，得到老先生的盛赞。</p>
+<blockquote>
+<p>1.国企大规模私有化，从当前27%的份额进一步降低到10%的份额。––当然，主要要卖给外资。</p>
+<p>2.通过大力支持民营企业的方式加快创新步伐––不管是苏联、德国、日本、韩国还是美国，其高新技术的发展无不得到政府的大力扶植和支持。世行提出的建议不得不让人怀疑这是一种遏制技术发展策略。</p>
+<p>3.让私营机构介入社会保障领域。––西方国家里，社会保障社会福利较好的欧洲，社会保障主要是政府承担的。美国因为里根搞得社会保障私有化带来太多弊端逼迫奥巴马又重新向国有化推进。</p>
+<p>4.搞财税改革确保地方政府有足够的财力––这不是我们分税制花了半天好不容易改回来的么。</p>
+<p>5.开放资本项目，让热钱自由进出––想想当初索罗斯是怎么带着热钱进出的。</p>
+</blockquote>
+<p>仔细看看这几板斧，是不是和有良策能救大明不倒的那些货色如出一辙呢。</p>
+<p>博主家乡在中部一个省会，父母都曾在一家大型国企工作，和很多人熟悉的大型国企一样，这个企业旗下也有宾馆，酒店，医院，食堂，还有自己的社区，全部的物业自己管理，住了几万人，社区沿街的楼盘一层全部是商铺，大概有几百间。十多年前，搞国企三产强制剥离的时候，因为负债高人员负担重，三产全部被私有化了，一个十层宾馆，一个企业医院，一个幼儿园和沿街几百间商铺除去负债作价130万被控股。</p>
+<p>控股以后大幅精简原有员工，再加上涨价，第二年就从亏损变成了大幅盈利。现在的状况是非持股管理层年薪30万起步，持股管理层分红，员工2000每个月，雇佣的都是40/50人员，爱干不干。</p>
+<p><strong>私有化除了涨价，还有个特点是分层，搞差额收费，买单人群依然主要是中产。</strong></p>
+<p><strong>如果把教育私有化，紧接着就会给你搞个教育分层，学费普通班一学期最低一万，你还别嫌贵，真正的精英教育还不止这个价，每个月十万起。学校分成精英小班和经济适用大班，小班教材用牛津的，大班就放羊快乐教育，你爱来不来。</strong></p>
+<p>每个人都有受教育的权利？错，穷逼只有言论自由，你可以自由的每天胡比比了。</p>
+<p>再把医疗私有化，和美国一样，医生和卖保险的赚的盆满钵满，国家医保还可以省一笔钱，<strong>说不得你还能打开新的技能点，学会怎么被扶上救护车以后自己爬下来。</strong></p>
+<blockquote>
+<p>2012年的联邦调查发现，每次乘坐的救护车成本平均在224美元（约1485元人民币）至2204美元（约14610人民币）之间。</p>
+</blockquote>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43oUJKfW34fLJ1s99PQkxxfeA9K68ib1leTUtice1OWibmY4PXzGQWHwAfaqHfaO49Dtx0SbsILoVrtQ/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43oUJKfW34fLJ1s99PQkxxfeA9K68ib1leTUtice1OWibmY4PXzGQWHwAfaqHfaO49Dtx0SbsILoVrtQ/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p>因为这些教训，在新自由主义和华盛顿共识臭不可闻的今天，即使是铁杆新自由主义者也不会愚蠢地主张国企全面私有化了。</p>
+<p>二、</p>
+<p>撒切尔当时有个亲密战友叫罗纳德·里根。在这段日子里，英美之间的特殊关系渡过了最为惬意的一段时期，里根曾褒扬撒切尔是“英格兰的人中龙凤”， 撒切尔则说里根是除了她的丈夫之外，“生命中第二重要的男人”。</p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43icAbvNlnkDQCsrcV4c7tviaOERQYGgnIpK7XNllnOVRSiaiblYzvdahrM0iaGz1L9JZsIdvqa9Nz0Rpw/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43icAbvNlnkDQCsrcV4c7tviaOERQYGgnIpK7XNllnOVRSiaiblYzvdahrM0iaGz1L9JZsIdvqa9Nz0Rpw/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p><strong>里根作为哈耶克的铁粉，没有搞私有化，他走的是减少政府监管和减税的道路。</strong></p>
+<p>从1950年代到1980年代，整个西方国家都在增加累进所得税。从富人那里挣钱补贴穷人，福利不断扩大。<strong>你要知道，政府本身不产生价值，它只通过税收做转移支付，正常的情况是税收少了，转移支付自然就要减少。美国的不同在于，他可以全世界发债借钱，这点我们后面再讲。</strong></p>
+<p>在这段时间里，西方社会之所以稳定，一个很重要的原因是依靠很高的所得税做转移支付来补贴穷人福利。</p>
+<p>里根减税的主要措施有两项：一是把最高的个人所得税从70%降到50%，然后降到38.5%；二是把税收档次从十五个等级减为四个等级，同时还引入加速折旧等措施来刺激经济增长。</p>
+<p>**减税的经济效果怎么样呢？膨胀的财政赤字将利率由12%左右推高到20%以上，美国经济出现了1.9%的负增长，这一降幅甚至超过70年代石油危机时的经济衰退。**1982年9月美国政府不得不推出一项新的税收公平和财政责任法案（Tax Equity and Fiscal Responsibility Act），该法案通过取消1981年法案中的加速折旧等规定实现了增税。之后，美国经济实现了强劲复苏。</p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="data:image/gif;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVQImWNgYGBgAAAABQABh6FO1AAAAABJRU5ErkJggg==" alt=""><span class="img-wrapper"><img src="data:image/gif;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVQImWNgYGBgAAAABQABh6FO1AAAAABJRU5ErkJggg==" alt=""></span></label></p>
+<p>关于减税，古典经济学有个重要的假设，国家给企业减税，企业就会拿这个钱扩大再生产，企业雇佣更多的人，就业率上升，减税带来的利润企业又会帮员工加工资，扩大消费，一举多得。所以减税是良药，能带动经济良性循环。</p>
+<p>可这个假设忽略了一个问题，**市场靠什么驱动––购买力需求。**没有新增需求，会扩大生产？生产出来你卖给谁？减税以后，企业利润多了会大部分拿来给员工发奖金？你是老板你会么？</p>
+<p><strong>我们前面说过，国家本身不产生价值，税收本质是转移支付。减税以后，国家能用来转移支付的钱变少了，以前用来修铁路电网医院和给底层补贴福利的钱，减到了富人口袋里。</strong></p>
+<p><strong>所以减税以后真实的情况是什么呢？因为需求没有增加，大部分大企业都不会去扩大再生产，而是把这部分拿到的钱做资本全球流动套利，加杠杆炒房炒地炒大宗炒股票，推高资产价格</strong>，不然你以为温哥华伦敦香港的高房价哪来的，全部靠赚工资的中产和底层贫苦劳动人民买上来的么？</p>
+<p>天天听人说自己税收负担重需要减税，可我有一点不明白，按照统计局数据，中国交个税的只有总人口的2%，不到3000万人。19年减税以后，月薪1万以下的，扣除各项，个税已经归零了，负担重在哪里。</p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK42Hs0Z6EFI2aXd3mm1sAqfokuiaJWbickB097a7t5iank5AOTJP4E6Fb0SmHe2rwLoG3jybNbO2pDYhQ/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK42Hs0Z6EFI2aXd3mm1sAqfokuiaJWbickB097a7t5iank5AOTJP4E6Fb0SmHe2rwLoG3jybNbO2pDYhQ/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p><strong>大多数人怕是不明白，除了减消费税和个税，其他减税都是给富人减，和你半毛钱关系都没。</strong></p>
+<p><strong>可能你们唯一有交集的是，有钱人拿减的税推高资产价格以后，你会在狂热中被收割，或者需要痛苦的接盘。</strong></p>
+<p>这些年不知道从哪天起，中产阶级和劳苦大众对皿煮这个词特别向往，对国进民退这个词特别反感，每天抗争着选出个亿万富翁来代表自己的利益，尽管当年的大资本家都曾经被打倒了，但是他们的后人依然是中上层，现在社会的主要矛盾体现在底层互殴上。</p>
+<p>凑不出首付的老百姓为逃税几个亿的明星不平，月薪刚过起征点的小白领为吃喝嫖赌都报销的老板抱怨所得税太高，好像自己是资本家散落民间的后代，转脸就要去交10亿的遗产税。</p>
+<p>虽然认真对比以后发现，从税制来说，中国目前已经是对富人最为宽松宽容竭尽全力保护的国家了，可中产依然都觉得富人是温室里的花朵，稍不留神就会夭折，得格外关爱呵护，可交税最多的是你自己啊。</p>
+<p>三、</p>
+<p>人们总是吹捧里根，政治上他确实很成功，通过减税，成功的打败了苏联。</p>
+<p><strong>但里根是一个特别坑爹的美国总统，他开创了一个牛逼理论，而且用这个理论天天给广大中产和劳动群众洗脑，减税会给所有人带来更多收入，吃瓜群众也相信了。从那时起，劳动人民一步步掉进他挖好的坑里，越来越穷。</strong></p>
+<p>到了今天，从美联社的民调数据看，普通美国群众存1000美元积蓄都越来越困难。</p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43zdG7uIGY8es4yIHicia7I28GDTLue5Fib71Vg1t6Dibicicn2ZJP0P3Y5cBU7aoibKRqicxsQsLSN7lR9nw/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43zdG7uIGY8es4yIHicia7I28GDTLue5Fib71Vg1t6Dibicicn2ZJP0P3Y5cBU7aoibKRqicxsQsLSN7lR9nw/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p>曾经在网上看到一张图，展示了历史上三次1%的人拿走了45%以上财富的结果。</p>
+<p>第一次发生在大萧条，随后发生了二战。第二次是07年，08年的时候发生了次贷危机。第三次就是现在，分化的起点就是里根减税的时代开始的，从那时起贫富差距开始急剧扩大。</p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43icAbvNlnkDQCsrcV4c7tviaYdicxibohJkOWibicQWeqoEPyibQvtJ7Yy8AenOVIicEMfSYXwiauRD5uZNDA/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43icAbvNlnkDQCsrcV4c7tviaYdicxibohJkOWibicQWeqoEPyibQvtJ7Yy8AenOVIicEMfSYXwiauRD5uZNDA/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p>被人们歌颂的里根留下了啥，一堆超级富豪和跨国财团。后面到了克林顿时代，企业税提高了很多，但熟悉美国的同学也都知道，那时候经济确实更好。</p>
+<p>最近特别应景的是，美国又有议员要征收70%的富人税，戴尔公司创始人说对富人高税收不利于经济，直接被麻省理工教授打了脸。</p>
+<p>说这个并不是为高税率辩解，而是一个正常的国家，税率必须找到一个平衡点，太低会造成资本快速聚集，造就一堆超级富豪。因为没有转移支付底层穷的要死，日子都过不下去，最后跑去参加了起义，最后拉着富人一起死。过去的历史就是这么循环的。</p>
+<p>税率太高，富人就都跑光了，对创造财富的积极性打击太重，人们都想着吃大锅饭。</p>
+<p>平衡最重要，也最难找。</p>
+<p>08年危机的本质是里根时代开始推行的哈耶克自由主义经济模式经历了三十多年的持续增长以后崩溃带来的一场信仰危机，剥削劳动人民到极致，贫富分化到极点以后带来的世界经济危机。</p>
+<p>当时被拉下神坛的不光是哈耶克的自由主义，还有全球收铸币税的美元。</p>
+<p>不管你承认不承认，拉开美元月线图，看看它的高点你就知道，美元本身的信用越来越低是大趋势，躺着就能全世界薅羊毛的年代慢慢要过去了。</p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK41GC5icF0NcXrVywN7uz2VKHUZ7C9z2tEX0VFYqwHAR66fn7lIhgBogh1045iaNicYBJGv4OXhhBOEqA/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK41GC5icF0NcXrVywN7uz2VKHUZ7C9z2tEX0VFYqwHAR66fn7lIhgBogh1045iaNicYBJGv4OXhhBOEqA/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p>钢铁侠2里面Vanko说：“如果你能让上帝流血，人们就不会在信仰他。”</p>
+<p>08年次贷危机就是哈耶克新自由主义这个上帝倒下的历程。</p>
+<p>那次危机没有爆发三战，很大程度是因为中国的四万亿，那时候救美国就是救自己，衍生的好处当然有，基建和产业都有了升级，这是肉眼看得见的。</p>
+<p>坏处是货币滥发带来了急速的贫富差距激化，资产价格推高的恶果也留给了中国自己。</p>
+<p><strong>各位可以回忆一下，是不是从2008年起，房价急剧飙升，资产收益和薪资收益的差距持续拉大。</strong></p>
+<p>危机虽然过去了，但美国没有罗斯福式的社会改革，也没有战争释放矛盾，后面持续的全球化让贫富悬殊激化卷土重来，各种对外制裁此起彼伏，本质上都是要钱填窟窿。</p>
+<p>四、</p>
+<p>里根时代给富人减税除了炒高资产价格还带来一个问题，那就是国债越来越多。</p>
+<p>因为税收不够，国家维持运转得借债，那就发国债借钱吧。如果后面还不够，那就只还利息不还本，这一切都是建立在美元信仰之上的。</p>
+<p>可以看一下美国国债的增速，每任总统翻一番。</p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK42Hs0Z6EFI2aXd3mm1sAqfoCOicnHlA15IAJWtaIAmRmsO6LpibLuEvvicL9QTiaST8jDs0g9X0icjojDw/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK42Hs0Z6EFI2aXd3mm1sAqfoCOicnHlA15IAJWtaIAmRmsO6LpibLuEvvicL9QTiaST8jDs0g9X0icjojDw/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p>到了最后一段奥巴马那里，几乎是几何加速度增长，2个任期借了8.59万亿，川普借的也不少，一个任期还没完，就借了4.78万亿。</p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK42Hs0Z6EFI2aXd3mm1sAqfozLoWVpqMLBadHEsib6iaJ7yhIiat5gQ6sCicQ4s07DeURDMrSdhia4lsGHw/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK42Hs0Z6EFI2aXd3mm1sAqfozLoWVpqMLBadHEsib6iaJ7yhIiat5gQ6sCicQ4s07DeURDMrSdhia4lsGHw/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p>按照现在的国债持有结构，美国的21万亿国债里，国内富人持有17万亿，其他部分外国投资者持有，最大的外部债主中国持有1万亿出头，这17万亿债务不消除，基本上全美国的中产世代为奴给富人打工，用自己的劳动剩余支付国债利息给富人。</p>
+<p>真底层也没所谓，拿福利领食品券就行了，这部分钱也得中产出。</p>
+<p>以前高税率的时候富人出大头，现在不都减税了嘛，大头当然得中产出了。</p>
+<p><strong>这条欧美中产世代为奴之路就是从里根时代打开的。</strong></p>
+<p><strong>这篇文章名字的来历，通往奴役之路也是这么来的。</strong></p>
+<p>在哈耶克的脑海里，计划经济和国家控制是通往奴役之路。</p>
+<p>不过他没想到的是，在他鼓吹的新自由主义理论指导下，脱离了国家控制的寡头们变身跨过资本集团，变成了新的奴役者。</p>
+<p><strong>当政府债务越来越高，国际资本成了政府的奴役者，反过来又开始榨干中产吃瓜群众。</strong></p>
+<p><strong>发达国家走过的路，我们未来一步都不会少走。</strong></p>
+<p>时间拉回现在，看看媒体报道，大家都知道年初开始，各种大减税又来了，我们前面讲了，减税最终会推高资产价格，今年伴随着减税还有宽松货币的双重叠加，历史的进程不可避免，最后哪部分资产价格又会被推高呢，我们拭目以待。</p>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="A008.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="A010.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="A008.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="A010.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+
+        <script src="clipboard-1626706a.min.js"></script>
+        <script src="highlight-abc7f01d.js"></script>
+        <script src="book-609e4cb8.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+    </body>
+</html>

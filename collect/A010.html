@@ -1,0 +1,309 @@
+<!DOCTYPE HTML>
+<html lang="zh" class="light sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>35岁是个坎，为啥到岁数就不想要你了 - 个人收藏</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="收藏看到的好文章">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="favicon-8114d1fc.png">
+        <link rel="stylesheet" href="css/variables-8adf115d.css">
+        <link rel="stylesheet" href="css/general-e96d0476.css">
+        <link rel="stylesheet" href="css/chrome-d279d366.css">
+        <link rel="stylesheet" href="css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "";
+            const default_light_theme = "light";
+            const default_dark_theme = "navy";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="toc-cc7a2c99.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('light')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                    </div>
+
+                    <h1 class="menu-title">个人收藏</h1>
+
+                    <div class="right-buttons">
+                        <a href="print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/taanng/blog_code_private" title="Git repository" aria-label="Git repository">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="35岁是个坎为啥到岁数就不想要你了"><a class="header" href="#35岁是个坎为啥到岁数就不想要你了">35岁是个坎，为啥到岁数就不想要你了</a></h1>
+<p>王小波在《黄金时代》里写道，“那一天我二十一岁，在我一生的黄金时代。我有好多奢望。我想爱，想吃，还想在一瞬间变成天上半明半暗的云。后来我才知道，生活就是个缓慢受锤的过程，人一天天老下去，奢望也一天天消失，最后变得像挨了锤的牛一样。可是我过二十一岁生日时没有预见到这一点。我觉得自己会永远生猛下去，什么也锤不了我。”</p>
+<p>首先给你一锤的是，中年危机。</p>
+<p>2018年1月份，一则视频刷爆了朋友圈。</p>
+<p>河北省唐山市取消了外环路上的收费站，被遣散的收费员组团去公司讨说法。</p>
+<p>一个小姐姐很气愤的说：“ 我现在啥也不会，你说裁员就裁员，让我怎么办？我们来的时候都很年轻，现在36了，人家都要30以内的，一听我36了，对不起，我们不要你，我们把青春都耗在这里，我们学东西也学不了，比20多岁的都慢了，也都不方便了，都不喜欢我们这样的劳动力了……我现在啥也不会，你说开裁员就裁员，你让我怎么办？”</p>
+<p>当时大家是把这件事当笑话看的，不少人嘲笑了他们，<strong>关系户，起点低，懒，混吃等死。</strong></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK41YI54OcSbIpWibnFNbrDdEnhicoXQ9hiceque46N0rOQD2ngHzicaXX9lWuh9ZwRMozwndDiadmdFkxvA/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK41YI54OcSbIpWibnFNbrDdEnhicoXQ9hiceque46N0rOQD2ngHzicaXX9lWuh9ZwRMozwndDiadmdFkxvA/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p>天道好轮回，苍天饶过谁，谁也别笑话谁。到了年底，中产和高知人群也有了同样的困扰，金融互联网公司大规模裁员，一篇《百万年薪38岁清华男被离职》又刷爆了水木论坛。</p>
+<p>寒冬突然就来了。这次裁员的主要对象，除去还没过试用期最便宜的那批，35岁以上的老员工首当其中。</p>
+<p>紧接着，赶在2019年除夕前，网易严选优化30%员工又给了高知人群一锤，<strong>趁着春节前裁员，正好省了年终奖。</strong></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43yDU5l7LrHIWkRST7gib2sic8oBeokMAL2CoXicbGlIV2Rc1n7ibEjQwDU8C6Nu4iaduyzia7HaMibjVJdw/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43yDU5l7LrHIWkRST7gib2sic8oBeokMAL2CoXicbGlIV2Rc1n7ibEjQwDU8C6Nu4iaduyzia7HaMibjVJdw/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p>一、</p>
+<p>从小一直听说，体制内是最好的避风港，稳定还能管你到老，所以每年看着大家乌央乌央的国考。咱高知人群擅长考试不是，失业了考公务员某个饭碗吧，发现<strong>年龄要求都是35周岁以下。</strong></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK41YI54OcSbIpWibnFNbrDdEnRzC3oLPA5DficIcdC9lJyriahQjoWFzjbZQleJxNdmnVJptpfD6SibKTg/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK41YI54OcSbIpWibnFNbrDdEnRzC3oLPA5DficIcdC9lJyriahQjoWFzjbZQleJxNdmnVJptpfD6SibKTg/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p>这两年35岁已经变成了一条分割线。辞退超龄员工是好多企业心照不宣的秘密。</p>
+<p>自古美人如名将，不许人间见白头。</p>
+<p><strong>别说白头，很多人刚刚秃头，就已经在公司平均年龄上拖了后腿。</strong></p>
+<p>职场两条线，横线是职务的天花板，竖线是年龄的天花板。在多数企业，一旦碰到天花板，又不能展现超常的价值，离滚蛋就不太远了。</p>
+<p>前两天一个央企小哥在讲。</p>
+<blockquote>
+<p><strong>年底人员调整，隔壁部门分过来一个70后的老哥，从二级部副总变成普通员工，年纪比上面三层领导都大，也是蛮尴尬的。</strong></p>
+<p>人口红利变成了人力包袱，这么多70后80后老师怎么处置以后会是个大买卖。</p>
+</blockquote>
+<p>降职留用其实算不错的结局了。多数人根本没办法在一个企业做到老。</p>
+<p>大家从小受的教育是一技傍身走天下，学个一技之长，一辈子不愁没饭吃。可技能点哪儿那么容易get，多数人工作以后的技能无非就是PPT，Word，Excel。以前工地搬砖，现在写字楼搬砖，新人培训3-5个月，随时上岗。</p>
+<p>抛开传统行业，新兴行业里风头最劲的是互联网，这些年行业大发展带来的红利和高收入让不少借东风的程序员有了幻觉，总以为是因为自己的能力，没办法接受自己就是大公司流水线做苦力搬砖的平庸员工，开口闭口就是技术大牛在哪儿不好混，看看阿里的行痴，谷歌的罗布派克。</p>
+<p>等到了三十岁，突然发现华为在34岁劝退，IBM在40岁裁员，中兴就更惨了点，45岁跳楼了，就连做教育培训的新东方都准备放弃平庸员工了。</p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43yDU5l7LrHIWkRST7gib2sicPhxZp6S7EiabCib9OL41gkWUgxhQLAMbFdiaKuQibalzRtKhoicWfMr1CkA/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43yDU5l7LrHIWkRST7gib2sicPhxZp6S7EiabCib9OL41gkWUgxhQLAMbFdiaKuQibalzRtKhoicWfMr1CkA/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p><strong>总有人告诉你什么时候开始都不晚，确实任何时候都有幸运儿和特例。</strong></p>
+<p><strong>但作为普通人，打鸡血时候还是要服从统计学规律。</strong></p>
+<p>Linkedin《职场人转折点报告》有个数据，人生可能遇到的转折点从23岁开始，27~30岁达到小高峰，31~35岁达到大高峰。</p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK41YI54OcSbIpWibnFNbrDdEnTcOkicUtCX5XtxcGymQ1XI1vVcZSeggktYKicXjADfCG15qWcBL4S0TQ/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK41YI54OcSbIpWibnFNbrDdEnTcOkicUtCX5XtxcGymQ1XI1vVcZSeggktYKicXjADfCG15qWcBL4S0TQ/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p>“什么时候开始都不晚”、“人生任何时候都存在可能性”是不假，毕竟褚时健75岁还创业成功了。</p>
+<p>不过对于普通人，发生几率肯定是有高有低的。</p>
+<p><strong>什么时候开始都不晚，说的是那些行业大牛，之前积累了强大资源的，或者在公司进入高级管理层，有股权的那部分人。</strong></p>
+<p><strong>这部分是百分之十的幸运儿，所有人都知道他们的选择比较多。</strong></p>
+<p>剩下的那百分之九十，也就是大多数人的命运，是完全不同的。</p>
+<p>国内两大高收入群体分布在金融和互联网，先不说年龄歧视，说说行业红利褪去或者工作强度。</p>
+<p>金融业去杠杆有多难受，去年一年大家都有体会，遍地哀嚎。</p>
+<p>互联网行业，按他们的工作强度，基本都是996。35岁的高龄，多少人能熬得住，吃得消。家庭平衡不好怎么办呢？公司也说了，你可以选择离婚。</p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="data:image/gif;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVQImWNgYGBgAAAABQABh6FO1AAAAABJRU5ErkJggg==" alt=""><span class="img-wrapper"><img src="data:image/gif;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVQImWNgYGBgAAAABQABh6FO1AAAAABJRU5ErkJggg==" alt=""></span></label></p>
+<p>走到管理层就安全了么？手下的兄弟们天天996加班，你自己回家老婆孩子热炕头，还没等老板开你，下面人的唾沫星子就要淹死你了。</p>
+<p>不过这个现象并不是我们国家独有，在老美那边也差不多，越生猛的公司，员工的平均年纪越小，虽然没人敢像国内这么明目张胆的把年龄歧视说出来，但它们都是这么做的。</p>
+<blockquote>
+<p><strong>2016年，亚马逊员工平均31岁，谷歌员工均龄30岁，脸书员工均龄28岁。</strong></p>
+<p>均龄38岁的老牌公司IBM，不久前被ProPublica 报道，2017年这家公司采用各种办法裁减<strong>40岁以上</strong>的员工。</p>
+</blockquote>
+<p><strong>在有赞这种公司，85年之前的员工已经是高龄了，招聘全部都要CEO特批，有的部门90年之前都要CEO审批了。</strong></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43yDU5l7LrHIWkRST7gib2sicr4bNNiaZ972DdPtcISymLkpetjeKDQZ8tjNycmLJwnTvpfzmhtnWGYg/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43yDU5l7LrHIWkRST7gib2sicr4bNNiaZ972DdPtcISymLkpetjeKDQZ8tjNycmLJwnTvpfzmhtnWGYg/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p>这种状况以后在会成为常态，毕竟互联网经历了十年的快速发展增长空间越来越小，连三四线渗透都快饱和了。增长放缓了，高薪岗位肯定就少了。每年又有大量毕业生，便宜的新鲜血液注入，可以替代又贵又不爱加班的高龄员工，我们称之为工程师红利。</p>
+<p>很多年以前，大批70,80后的父母在一个企业生根发芽，尤其是那种有食堂，学校幼儿园的大国企，几乎进去就是一辈子。</p>
+<p>童年留下的印象太深，**很多人以为，最不济，也能找个公司安安稳稳混到退休，现在这种事儿早就不复存在了。**这些长幼有序温馨无比的公司，如果没有垄断资源，都一个个悄无声息的倒闭了。</p>
+<p>如果你去过HR群，会发现下面的对话是常态。</p>
+<blockquote>
+<p><strong>“中层以下，35岁肯定不要，30岁以上最好也别要，除非带资源，带流量，带可估量的收益”。</strong></p>
+<p>“25岁＋的女员工，一定问清楚婚育计划，已婚的暗示她两年内不能要孩子”。</p>
+<p><strong>“30岁以上的应聘者，看简历基本上能看出人性的选择，跳槽喜欢从高往低走的，多半是图个高薪舒服养老的，这种人不能要”。</strong></p>
+<p><strong>“面中层，瞄准86年-91年，团队主管最好是87年、88年的”。</strong></p>
+<p>“中层管理者年轻化，条件差不多，选年轻的”。</p>
+</blockquote>
+<p><strong>工作越来越像职业运动员，28岁到达巅峰，35岁必须退役。你以为你做的是脑力劳动，其实你就是个做体力劳动搬砖的。</strong></p>
+<p>不用说一般的上班族，就连现在的演艺圈，都没人用老戏骨了。</p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK41YI54OcSbIpWibnFNbrDdEn4nNibEEdO2eaPYvPYAHHgWiad54cOdvCEsTagyQYUawRqds71Lc9iaAGw/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK41YI54OcSbIpWibnFNbrDdEn4nNibEEdO2eaPYvPYAHHgWiad54cOdvCEsTagyQYUawRqds71Lc9iaAGw/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p>不光濮存昕，孙红雷都自曝3年没接到什么好剧本了，只好天天忙着参加综艺节目。</p>
+<p>女演员有资源的，30多岁还能演青春偶像剧。没资源的，40不到就在演带孙子的婆婆了。毕竟小鲜肉流量明星培养起来速度惊人，粉丝也舍得花钱。这个不行，资本就烧钱再换一个。</p>
+<p>二、</p>
+<p>同样，现代企业体系中，尤其是资源福利体系完善，培训系统完备的公司，把一个刚刚毕业的行业小白培养成熟手，慢的话，也不过三四年的时间。</p>
+<p><strong>他们精力充沛，能适应高强度工作，性价比还高。</strong></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK41YI54OcSbIpWibnFNbrDdEn6wDbEibkWWnaqt7iapKiaIENHsIHpgu9Zy1biafTVrDwibs2Akfq5AaJV9w/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK41YI54OcSbIpWibnFNbrDdEn6wDbEibkWWnaqt7iapKiaIENHsIHpgu9Zy1biafTVrDwibs2Akfq5AaJV9w/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p>有一种活在10年前的吹逼是，“35岁以上还要找工作也太失败了吧，混到这个年纪谁不是靠内推。”</p>
+<p>现在哪有那么多岗位给你内推，在一个正常公司，一般人的天花板就是中层，也就是所谓的总监级。</p>
+<p>普通人没有特别的际遇很难突破这个层级，总监级正常的死亡年限在45岁，后面还有20年时间才到退休。</p>
+<p>不说业绩压力和每年与时俱进的KPI，单单是后面二十年一朝天子一朝臣的人事斗争，你能坚持下来么？你的嫡系领导倒了怎么办？</p>
+<p>去年底开始，很多行业的死亡线进一步下行到40岁，超过40岁要特批。30多岁当上总监，春风得意，抬头一看，离死亡线基本没两年，转了管理也就判了个缓刑罢了。</p>
+<p>大公司总监可不像理发店tony老师这种总监，虽然只是个中层门槛，但上位也没那么容易，不是光智商情商具备，还需要一点运气，一点机遇。</p>
+<p>对这个级别，老板也越来越没有耐心，可以发你百万年薪，但要是半年不出成绩，对不起，要变脸了。其实能忍半年的算好老板了，有的不过2、3个月耐心。</p>
+<p><strong>还有一种吹逼是，掌握核心竞争力成为公司不可或缺的人。</strong></p>
+<p><strong>Naive，大公司不可能让你不可或缺，每个人都是流水线上的螺丝钉，离开平台你啥也不是；一般的小公司你又能学到什么核心竞争力。</strong></p>
+<p><strong>能熬到退休，收入越来越高的行业，怕是只有医生、律师、手艺人这种吃资历的行业了。</strong></p>
+<p>有句鸡汤告诉你说，永远年轻，永远热泪盈眶。事实上，<strong>人不会永远年轻，但永远有人年轻。</strong></p>
+<p>三、</p>
+<p>只说问题，不说解决方案，那是卖焦虑，但这个问题确实无解，你越觉得离不开这个岗位会被淘汰，最后你被淘汰的可能性就越大，身边比较成功的，都是早早未雨绸缪开始准备的，又或者是把自身多年积累发挥到极致的。</p>
+<p><strong>你25岁和35岁的人有同样的水平，你是公司性价比最高的资源，你35岁还只能做30岁的事儿，那你就是公司性价比最低的人力成本。作为成本的多数中年人，最后都被公司当做用过的纸巾扔掉了。</strong></p>
+<p>大部分人，不在体制内的，职业生涯都是无法善终的。什么努力提升自己，成为不可替代的人才这种鸡汤只能骗骗二十岁的年轻人。很多TOP级的巨头企业，管理层被裁以后找不到出路的太多了。</p>
+<p>身边有个大哥，是个外资公司的中国区首席代表，奔五的高龄拿着200万的年薪，每天过的颤颤巍巍，亚洲区已经是集团唯一业绩有增长的市场了，可去年年初依然被裁了，因为公司整体增速不过关，CEO需要找一个替罪羊，他年纪最大又最贵，首当其冲。被裁后也求过职，年薪打个五折都找不到同级工作，最后无奈创业了。</p>
+<p>社会上出现的一批突然被迫“被动创业”的高收入高学历人群大概经历都和这大哥差不多，人到中年失业以后，发现这个社会已经不再为他们提供合适的就业机会，没办法只能自己干了。这还是已经熬到中层以上的人群，还有熬来熬去都公司底层的呢，替代起来更容易。</p>
+<p>在 <a href="http://mp.weixin.qq.com/s?__biz=MzU4Mzc4MzIyOA==&amp;mid=2247483814&amp;idx=1&amp;sn=cbc7f67d8898f5e4f0380b9eedaef01d&amp;chksm=fda287f5cad50ee3d86e18fe69998d5644eb84b6d1a89fd7c516198051cb6e8bc7ce05488f7e&amp;scene=21#wechat_redirect">写在2019的开始</a> 里面我曾经讲过，这世上没啥东西是能一辈子稳定的。过去十年的稳定，在每十年的社会变革中都会被剧烈冲击，居安思危往前走才是正道。这世界最大的不变就是变化。时代如飓风，岁月静好从来都不存在。要学会滚自己的的雪球，寻求投入小，边际杠杆大的东西。</p>
+<p><strong>一个可行的小建议是，不管是上班还是准备创业，都该用业余时间培养自己的副业，利用自己的技能资源或者工作经验，做一些可积累的事儿，越早积累越好，越早积累越容易出效果。</strong></p>
+<p>改变是胜利者的通行证，安逸是淘汰者的墓志铭。</p>
+<p>既然中年危机是必然的，就要早点开始准备，不要把青春全部压在职场上。</p>
+<p>举个例子吧，大家都知道纸媒这两年都在走下坡路，这两年倒闭关门的报纸杂志不计其数，可是这几年从纸媒出来的创业者也不计其数，写公号不过是他们以前的副业，后面很多人都过上了比过去潇洒的多的生活。</p>
+<p>2013年，还在《外滩画报》做总编的徐沪生已经是当时上海滩薪水最高的总编了，也就是那时起，他意识到纸媒要完了，体制的框架无法突破，大家越来越不爱看了，他开始筹备“一条”。</p>
+<p>2015年5月，做了8年时政记者报道国家大事，之后又进入《南都娱乐》成为首席的方夷敏撕下记者标签，化身买神教主，开始专职打理自己以前业余时间写的公号“黎贝卡的异想世界”。在那篇《六年，公号改变命运》里，曾经对她有个描述。</p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43yDU5l7LrHIWkRST7gib2sicl5VDzlWWFssDtWgFWAWTbeItUJnOVFMxiad1G1FBktXWD4VX60LXpVw/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""><span class="img-wrapper"><img src="https://mmbiz.qpic.cn/mmbiz_jpg/BSbL23YpK43yDU5l7LrHIWkRST7gib2sicl5VDzlWWFssDtWgFWAWTbeItUJnOVFMxiad1G1FBktXWD4VX60LXpVw/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" alt=""></span></label></p>
+<p>类似经历的还有何君，2013年她还在一家门户网站负责娱乐，和搭档陈执雄注册了毒舌电影，打出干掉烂片，只说真话的slogan。通过对《富春山居图》不遗余力的吐槽积累了第一批粉丝，2014年门户网站式微，11月，俩人开始全职运营“毒舌电影”。</p>
+<p>空余时间好好琢磨一下副业，花点心思在上面，说不定最后还会变成和副业认识的伙伴们一起创业。</p>
+<p>同样是初创公司，可比不知道哪儿冒出来一家公司高薪、期权来挖你的，来得靠谱得多。</p>
+<p><strong>人的发展说破天也就纵向和横向俩方向，努力也就这两个突破口。</strong></p>
+<p>纵向就是工作上着手，努力升职，这个方向辛苦一点。不但领导岗位数量有限，天花板也比较难突破，到了企业中层也会面临到年纪滚蛋的问题。</p>
+<p>横向就是利用自己的兴趣爱好特长资源发展副业，就像上面几个记者一样，尽量做投入小边际杠杆大的东西，尤其开始的试错成本一定要小。这个做好了赚点钱真不难。</p>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="A009.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="A009.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+
+        <script src="clipboard-1626706a.min.js"></script>
+        <script src="highlight-abc7f01d.js"></script>
+        <script src="book-609e4cb8.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+    </body>
+</html>
